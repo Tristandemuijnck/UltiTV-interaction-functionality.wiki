@@ -25,4 +25,5 @@ De volgende content staat in de aangeleverde REST API:
   * Offense/Defense
   * Hold/Break
 
- 
+# Relevant studentenwerk
+Er is geen relevant studentenwerk, omdat dit een nieuwe opdrachtgever is. Er is wel al een versie gemaakt door de opdrachtgever zelf.  
