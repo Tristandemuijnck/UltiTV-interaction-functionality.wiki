@@ -22,3 +22,10 @@ Ik ben begonnen met het maken van LoFi schetsen.
 | <img src="https://user-images.githubusercontent.com/43402897/225288441-ce861158-b82b-46f9-9c9a-4a5ba6fe655e.png" width=600> |
 |:--:|
 |*Versie 3 - Desktop*|
+
+## Breakdown
+Na het maken van de LoFi schetsen ben ik aan de slag gegaan met het maken van een breakdownschets.
+
+| <img src="https://user-images.githubusercontent.com/43402897/225415881-4dc0f97c-05ef-4aa1-9755-b5628d9c7f1e.png" width=600> |
+|:--:|
+|*Versie 3 - Breakdown*|
