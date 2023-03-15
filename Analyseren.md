@@ -24,9 +24,10 @@ De volgende content staat in de aangeleverde REST API:
   * Turnovers
   * Offense/Defense
   * Hold/Break
+* Player extra info
 
 # Relevant studentenwerk
-Er is geen relevant studentenwerk, omdat dit een nieuwe opdrachtgever is. Er is wel al een versie gemaakt door de opdrachtgever zelf.  
+Er is geen relevant studentenwerk, omdat dit een nieuwe opdrachtgever is. Er is wel al een versie gemaakt door de opdrachtgever zelf die wij gebruiken als inspiratiebron voor welke data er in moet komen te staan.  
 
 # Briefing/Debriefing
 
@@ -47,3 +48,16 @@ Ulti.Tv wil een nieuw design voor de commentary view van hun product ‘Commenta
 
 ## Aanleiding
 Ulti.Tv wil graag ons perspectief hebben op het product dat zij hebben gemaakt. Daarnaast is er een klein budget, omdat het werken bij Ulti.tv vrijwilligerswerk is en er geen grote sponsors zijn.
+
+## Oplevering
+De oplevering staat gepland op 17 maart. Na de oplevering zal er een evaluatie plaatsvinden om te bepalen of het doel van de opdracht is bereikt en of er nog verbeterpunten zijn.
+
+De inhoud van de oplevering is een page van de commentary view met daarin de data van de wedstrijd, speler info en scoreboard.
+
+## Randvoorwaarden
+* Huisstijl van UltiTv
+* Snelle laadtijd
+* Tablet/desktop responsiveness
+
+## Doelgroep
+De doelgroep bestaat uit commentatoren van ultimate frisbee wedstrijden.
