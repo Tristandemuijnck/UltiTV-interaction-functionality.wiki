@@ -15,7 +15,7 @@ Ik ben begonnen met het maken van LoFi schetsen.
 |*Versie 2*|
 
 ### Schets 3
-| <img src="https://user-images.githubusercontent.com/43402897/225288351-273bed7d-c549-4683-8422-9d1284fa227c.png" width=600> |
+| <img src="https://user-images.githubusercontent.com/43402897/225288351-273bed7d-c549-4683-8422-9d1284fa227c.png" height=600> |
 |:--:|
 |*Versie 3 - Mobile*|
 
