@@ -1,8 +1,2 @@
-# Code refactoring
-
-* Custom properties – DRY code.
-* Commenting code – explain functions.
-* Semantics – Do elements have meaning? 
-* Consistency – Space between selector and {}, use of semicolon.
-* Readability – Indenting code, white spacing between elements.
-* Naming things – camelCase, English names.
+# Testfase
+Ik heb tijdens dit project op meerdere momenten feedback ontvangen. Zowel tijdens de code/design reviews als via Discord calls. Hier heb ik feedback ontvangen in de vorm van issues. Deze issues probeer ik waar mogelijk meteen op te lossen.
