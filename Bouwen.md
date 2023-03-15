@@ -48,7 +48,14 @@ Ik heb op een aantal punten CSS aangepast om ervoor te zorgen dat de website er 
 
 <img src="https://user-images.githubusercontent.com/43402897/225420038-16aed1c9-bd0e-44c7-a376-1737d8df5e3d.png" width=500>
 
+# Code refactoring
+Nu ik het grootste deel van mijn code af heb, ga ik aan de slag met het refactoren van de code. Dit kan op een aantal manieren:
 
-
+* Custom properties – DRY code.
+* Commenting code – explain functions.
+* Semantics – Do elements have meaning? 
+* Consistency – Space between selector and {}, use of semicolon.
+* Readability – Indenting code, white spacing between elements.
+* Naming things – camelCase, English names.
 
 
