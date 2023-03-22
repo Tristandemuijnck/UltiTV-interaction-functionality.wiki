@@ -14,12 +14,13 @@ Ik ben begonnen met het inventariseren van de opdracht. Dit heb ik onderverdeeld
 * Onderzoek opdracht
 
 ## Ontwerpen
+* Lofi schets
+* Breakdown schets
 * Wireflow
   * Core functionaliteit
   * Formulieren
   * Sturen van data
   * Success state & errors
-* Breakdown schets
 
 ## Bouwen
 * Setup ontwikkelomgeving
@@ -43,3 +44,8 @@ Ik ben begonnen met het inventariseren van de opdracht. Dit heb ik onderverdeeld
   * CanIUse
   * html5test
   * css3test
+
+# Project board
+Na de inventarisatie heb ik een aantal belangrijke mijlpalen binnen het project op een project board gezet.
+
+[Project Board](https://github.com/users/Tristandemuijnck/projects/4/views/1)
