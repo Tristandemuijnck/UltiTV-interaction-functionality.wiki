@@ -4,15 +4,25 @@ Tijdens het ontwerpen van de website voor dit project heb ik een aantal schetsen
 ## LoFi
 Ik ben begonnen met het maken van LoFi schetsen voor de player cards. Het is de bedoeling dat er rond de 25 players op de page passen. Dit maakt het ontwerpen van een card ingewikkeld door de beperkt beschikbare ruimte.
 
-### Schets 1
-| <img src="https://user-images.githubusercontent.com/43402897/226900996-ff9c1ea2-50d8-4de8-ab9b-eab07d1c9103.png" width=600> |
-|:--:|
-|*Player card layout met verschillende card opties*|
+### Player card
+| <img src="https://user-images.githubusercontent.com/43402897/226900996-ff9c1ea2-50d8-4de8-ab9b-eab07d1c9103.png" width=500> | <img src="https://user-images.githubusercontent.com/43402897/226901185-5abebe2e-e482-4689-bc1e-6a632ed098bf.png" width=500> |
+|:--:|:--:|
+|*Player card layout met verschillende card opties*|*Losse player card opties*|
 
-### Schets 2
-| <img src="https://user-images.githubusercontent.com/43402897/226901185-5abebe2e-e482-4689-bc1e-6a632ed098bf.png" width=600> |
-|:--:|
-|*Losse player card opties*|
+### Teams
+| <img src="" width=500> | <img src="" width=500> |
+|:--:|:--:|
+|**|**|
+
+### Team players
+| <img src="" width=500> | <img src="" width=500> |
+|:--:|:--:|
+|**|**|
+
+### Players
+| <img src="" width=500> | <img src="" width=500> |
+|:--:|:--:|
+|**|**|
 
 ## Breakdown
 Na het maken van de LoFi schetsen ben ik aan de slag gegaan met het maken van een breakdownschets.
