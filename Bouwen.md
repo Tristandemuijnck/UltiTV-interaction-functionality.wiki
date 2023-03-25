@@ -20,4 +20,36 @@ Daarnaast heb ik alle content voor de teams site in mijn html gezet. Dit zorgt e
 
 ![image](https://user-images.githubusercontent.com/43402897/227745636-d0e4e6ac-0f1f-4930-88e3-2fc5f5f1a84e.png)
 
+## Styling
+
+Vervolgens ben ik aan de slag gegaan met het stylen van de nieuwe page. Ik heb hierbij gekozen voor het gebruik van een table om de data zo overzichtelijk mogelijk weer te geven. Daarnaast probeer ik niet te veel verschillende kleuren te gebruiken om ervoor te zorgen dat er geen onnodige afleiding is.
+
+![image](https://user-images.githubusercontent.com/43402897/227745783-4f7995c4-0b0f-4a3d-aded-669eccb2f7f8.png)
+
+Ook heb ik een mobile versie gemaakt van deze tabel. De uitdaging hierbij was het weergeven van een brede tabel vol met data op een smal scherm. Dit heb ik uiteindelijk gedaan door de originele table head weg te halen en een before te gebruiken voor de table cells met als attribute data-label.
+
+```css
+.team-table thead{
+    border: none;
+    clip: rect(0 0 0 0);
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    padding: 0;
+    position: absolute;
+    width: 1px;
+}
+
+.team-table td::before{
+    content: attr(data-label);
+    float: left;
+    font-weight: bold;
+    text-transform: uppercase;
+}
+```
+
+
+![image](https://user-images.githubusercontent.com/43402897/227745838-36108578-4713-48dd-8c38-de3b64c615d5.png)
+
+
 
