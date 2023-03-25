@@ -15,4 +15,9 @@ Nu ik alles klaar heb gezet en alles heb geinstalleerd kan ik beginnen met het m
 
 ## Start
 
+Ik ben begonnen met het maken van een navigatiebar. Deze komt op elke pagina om makkelijk door de site te kunnen navigeren.
+Daarnaast heb ik alle content voor de teams site in mijn html gezet. Dit zorgt ervoor dat ik een overzicht heb van alle content die op de website komt te staan.
+
+![image](https://user-images.githubusercontent.com/43402897/227745636-d0e4e6ac-0f1f-4930-88e3-2fc5f5f1a84e.png)
+
 
