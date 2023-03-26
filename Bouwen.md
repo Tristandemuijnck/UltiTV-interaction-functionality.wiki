@@ -51,5 +51,12 @@ Ook heb ik een mobile versie gemaakt van deze tabel. De uitdaging hierbij was he
 
 ![image](https://user-images.githubusercontent.com/43402897/227745838-36108578-4713-48dd-8c38-de3b64c615d5.png)
 
+## Player list
+Na het maken van de team list ben ik begonnen met het maken van de player list. Deze wordt verbonden met de team list door middel van een teamId/teamnaam. Ik doe vervolgens een fetch voor alle spelers uit het geselecteerde team en plaats de spelers in een list.
 
+Ook maak ik een component voor alle team facts die beschikbaar zijn.
+
+![image](https://user-images.githubusercontent.com/43402897/227748597-30231ca4-d9ce-4394-b882-afadb1f80821.png)
+
+ 
 
