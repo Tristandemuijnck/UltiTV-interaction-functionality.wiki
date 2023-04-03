@@ -53,4 +53,15 @@ Vervolgens heb ik een wireflow gemaakt voor het toevoegen van een speler.
 |:--:|
 |*Wireflow speler toevoegen*|
 
+## Sitemap
+| <img src="https://user-images.githubusercontent.com/43402897/229570803-65b28cda-8baf-4db5-a978-f19409d064cd.png" width=600> |
+|:--:|
+|*Sitemap*|
+
+## Control flow
+| <img src="https://user-images.githubusercontent.com/43402897/229570847-18ead4b0-d519-4067-9231-91e968138f11.png" width=600> |
+|:--:|
+|*Control flow van de verschillende routes*|
+
+
 
