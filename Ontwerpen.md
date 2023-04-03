@@ -47,3 +47,10 @@ Na het maken van de LoFi schetsen ben ik aan de slag gegaan met het maken van ee
 |:--:|
 |*Forms voor alle dialogs. Team/Speler/Fact toevoegen*|
 
+## Wireflow
+Vervolgens heb ik een wireflow gemaakt voor het toevoegen van een speler.
+| <img src="https://user-images.githubusercontent.com/43402897/229561314-8bd8a66d-ea56-48a7-9422-2c7972ec6883.png" width=800> |
+|:--:|
+|*Wireflow speler toevoegen*|
+
+
