@@ -58,5 +58,32 @@ Ook maak ik een component voor alle team facts die beschikbaar zijn.
 
 ![image](https://user-images.githubusercontent.com/43402897/227748597-30231ca4-d9ce-4394-b882-afadb1f80821.png)
 
+## Player info
+De volgende pagina na de player list is de player info page. Hier wordt de basisinformatie over een speler weergegeven samen met een aantal feiten over de speler. 
+
+Deze page is verbonden met de player list page door middel van een spelerId. Vervolgens doe ik een fetch om alle info op te halen. Ook is er een fetch voor de extra feiten.
+
+![image](https://user-images.githubusercontent.com/43402897/229572495-9fef97a5-b256-4ee8-a5c3-5d60f3a5c98d.png)
+
+
+## Add player
+Voor het toevoegen van een speler zijn een aantal dingen nodig. Er moet een form komen om alle data in te vullen en er moet duidelijk zijn bij welk team deze speler hoort. Dit wordt gedaan door middel van een teamId in de URL. Deze wordt vervolgens met ```req.query.teamId``` uit de URL gehaald. 
+
+Een speler kan toegevoegd worden met een knop op de players page.
+
+Nadat een speler is toegevoegd wordt de gebruiker doorgestuurd naar de players page, waar de nieuwe speler te zien is.
+
+![image](https://user-images.githubusercontent.com/43402897/229573344-ab086f2b-8fe3-4ccd-babd-c8e4baf442a3.png)
+
+De questions in de form worden uit de API gehaald, zodat dit een dynamisch veld is. Mochten er meer vragen worden toegevoegd, hoeft er geen nieuwe code worden toegevoegd. Dit wordt als volgt gedaan:
+```EJS
+<% if (typeof questions !== "undefined") { %>
+    <% questions.forEach(question => { %>
+        <option value="<%= question.id %>"><%= question.title %></option>
+    <% }) %>
+<% } else { %>
+    <p>No questions available.</p>
+```
+
  
 
