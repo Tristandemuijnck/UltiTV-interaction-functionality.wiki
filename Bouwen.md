@@ -85,5 +85,24 @@ De questions in de form worden uit de API gehaald, zodat dit een dynamisch veld 
     <p>No questions available.</p>
 ```
 
+## Enhancement
+Ik heb een enhancement toegepast op de players page. Als er geen javascript beschikbaar is gaat de add player knop naar een andere page. Is er wel javascript aanwezig dan komt er een modal op de player page met de add player form.
+
+![image](https://user-images.githubusercontent.com/43402897/229608127-f191ceef-a6f1-4147-9819-cb1b727f0613.png)
+
+Dit heb ik gedaan met behulp van de `event.preventDefault()` functie binnen javascript. Deze zorgt ervoor dat de default action van een element wordt tegen gehouden. In dit geval is het om te zorgen dat de anchor niet naar een andere page gaat. 
+(https://developer.mozilla.org/en-US/docs/Web/API/Event/preventDefault)
+
+```javascript
+openBtn.addEventListener('click', (event) => {
+    // Prevent the anchor from going to another page
+    event.preventDefault()
+
+    // Open modal
+    modal.classList.toggle('modal-show')
+})
+```
+
+
  
 
