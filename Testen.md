@@ -22,18 +22,18 @@ De uitkomst van de test is dat de mobile versie werkt naar behoren.
 ## Tablet
 De uitkomst van de tablet test is dat de tablet versie ook werkt naar behoren. 
 
-<img src="https://user-images.githubusercontent.com/43402897/229901095-25a525c7-5a4a-42fb-9a21-8fa1145f749d.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901129-fdc19caf-5b80-41c5-8bc2-fd74dca28146.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901158-64d52386-c401-4133-b6d3-7e4149763577.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901188-b68747d8-5cb3-4717-837f-cb3c2f5a5a1b.png" width="600">
+<img src="https://user-images.githubusercontent.com/43402897/229901095-25a525c7-5a4a-42fb-9a21-8fa1145f749d.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901129-fdc19caf-5b80-41c5-8bc2-fd74dca28146.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901158-64d52386-c401-4133-b6d3-7e4149763577.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901188-b68747d8-5cb3-4717-837f-cb3c2f5a5a1b.png" width="500">
 
 ## Desktop
 Tenslotte was het de beurt aan de desktop versie. Ook hier was alles in orde.
 
-<img src="https://user-images.githubusercontent.com/43402897/229901357-bb2219e5-81ec-4729-93a6-0791068e4322.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901377-2b06fade-1092-4831-ab81-787ae6ea441b.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901411-11e7fd58-9162-439d-a07f-87944b45c4e2.png" width="600">
-<img src="https://user-images.githubusercontent.com/43402897/229901437-b3abc1ca-457f-43d4-bfc9-eee381d93e42.png" width="600">
+<img src="https://user-images.githubusercontent.com/43402897/229901357-bb2219e5-81ec-4729-93a6-0791068e4322.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901377-2b06fade-1092-4831-ab81-787ae6ea441b.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901411-11e7fd58-9162-439d-a07f-87944b45c4e2.png" width="500">
+<img src="https://user-images.githubusercontent.com/43402897/229901437-b3abc1ca-457f-43d4-bfc9-eee381d93e42.png" width="500">
 
 
 
