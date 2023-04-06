@@ -35,7 +35,18 @@ Tenslotte was het de beurt aan de desktop versie. Ook hier was alles in orde.
 <img src="https://user-images.githubusercontent.com/43402897/229901411-11e7fd58-9162-439d-a07f-87944b45c4e2.png" width="600">
 <img src="https://user-images.githubusercontent.com/43402897/229901437-b3abc1ca-457f-43d4-bfc9-eee381d93e42.png" width="600">
 
+# Feedback opdrachtgever
+Ik heb tijdens de sprint review van deze sprint een presentatie gehouden voor de opdrachtgever waar ik heb laten zien wat ik allemaal heb toegevoegd sinds de vorige sprint. Ik heb hierbij feedback ontvangen over wat er precies beter zou kunnen. De volgende puntent zijn aan bod gekomen.
 
+- Scaling cards based on size.
+- Lowercase o/d
+- Score taking up too much space
+- Players names bigger
+- Chance to show first or last name bigger
+- Customization
+- Dont fill boxes in
+- Bold digits
+- Commentary source logo
 
 
 
