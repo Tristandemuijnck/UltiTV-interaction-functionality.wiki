@@ -48,6 +48,9 @@ Ik heb tijdens de sprint review van deze sprint een presentatie gehouden voor de
 - Bold digits
 - Commentary source logo
 
+![image](https://user-images.githubusercontent.com/43402897/230729674-f2c7ceea-4311-4b38-9320-86f1cc598e5d.png)
+
+
 
 
 
